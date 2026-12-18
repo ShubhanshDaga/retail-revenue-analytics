@@ -1,6 +1,6 @@
 # Retail Revenue & Customer Analytics
 
-A reproducible SQL and Python portfolio project focused on retail revenue, data quality and management reporting. This is an AI-assisted learning project using generated synthetic data, not actual customer transactions.
+A reproducible SQL and Python portfolio project focused on retail revenue, data quality and management reporting. Synthetic data is used for this portfolio case study; it does not represent actual customer transactions.
 
 ## Business question
 How can a retail team establish trustworthy sales KPIs, monitor revenue and profitability, and identify performance by month, region and customer cohort?
